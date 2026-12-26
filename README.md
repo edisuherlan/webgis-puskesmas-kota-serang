@@ -109,6 +109,10 @@ Setiap data mengikuti ketentuan sumbernya.
 
 ## Status
 
-Aplikasi penelitian, bukan situs resmi Pemerintah Kota Serang. Artikel ilmiahnya sedang disiapkan. Lisensi kode belum ditetapkan.
+Aplikasi penelitian, bukan situs resmi Pemerintah Kota Serang. Artikel ilmiahnya sedang disiapkan.
+
+## Lisensi
+
+Kode di repo ini memakai [lisensi MIT](LICENSE). Lisensi itu tidak berlaku untuk data di folder `data/` dan `aset/`, yang mengikuti ketentuan sumber masing-masing.
 
 Pengelola: Edi Suherlan, S1 Informatika, Universitas Faletehan.
