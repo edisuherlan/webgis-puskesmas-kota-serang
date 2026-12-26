@@ -1,0 +1,41 @@
+{
+  "geser_m": 100,
+  "ulangan": 200,
+  "dasar": {
+    "luas_beda_persen": 17.45,
+    "penduduk_beda_persen": 23.62
+  },
+  "luas_beda_persen": {
+    "terkecil": 16.02,
+    "median": 17.18,
+    "terbesar": 18.46
+  },
+  "penduduk_beda_persen": {
+    "terkecil": 21.73,
+    "median": 23.4,
+    "terbesar": 25.18
+  },
+  "kelurahan_jawaban_titik_tengah_berubah_terbanyak": 6,
+  "banding_osm_m": [
+    {
+      "nama": "Walantaka",
+      "objek": "way 1317060660",
+      "jarak_m": 6.4
+    },
+    {
+      "nama": "Cikeusal",
+      "objek": "way 1317056742",
+      "jarak_m": 14.6
+    },
+    {
+      "nama": "Kibin",
+      "objek": "node 11366640060",
+      "jarak_m": 26.7
+    },
+    {
+      "nama": "Cibeber",
+      "objek": "way 530185915",
+      "jarak_m": 17
+    }
+  ]
+}

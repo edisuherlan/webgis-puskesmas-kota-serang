@@ -1,0 +1,89 @@
+{
+  "total_worldpop": 733273,
+  "garis_lurus": {
+    "3000": {
+      "kelurahan_di_luar": 8,
+      "menurut_titik_tengah": {
+        "jiwa": 50990,
+        "persen": 6.95
+      },
+      "menurut_sel": {
+        "jiwa": 48527,
+        "persen": 6.62
+      },
+      "jauh_tetapi_dihitung_dekat": {
+        "jiwa": 13801,
+        "persen": 1.88
+      },
+      "dekat_tetapi_dihitung_jauh": {
+        "jiwa": 16265,
+        "persen": 2.22
+      }
+    },
+    "5000": {
+      "kelurahan_di_luar": 0,
+      "menurut_titik_tengah": {
+        "jiwa": 0,
+        "persen": 0
+      },
+      "menurut_sel": {
+        "jiwa": 4349,
+        "persen": 0.59
+      },
+      "jauh_tetapi_dihitung_dekat": {
+        "jiwa": 4349,
+        "persen": 0.59
+      },
+      "dekat_tetapi_dihitung_jauh": {
+        "jiwa": 0,
+        "persen": 0
+      }
+    }
+  },
+  "lewat_jalan": {
+    "3000": {
+      "kelurahan_di_luar": 21,
+      "menurut_titik_tengah": {
+        "jiwa": 167254,
+        "persen": 22.81
+      },
+      "menurut_sel": {
+        "jiwa": 134445,
+        "persen": 18.33
+      },
+      "jauh_tetapi_dihitung_dekat": {
+        "jiwa": 41637,
+        "persen": 5.68
+      },
+      "dekat_tetapi_dihitung_jauh": {
+        "jiwa": 74445,
+        "persen": 10.15
+      }
+    },
+    "5000": {
+      "kelurahan_di_luar": 3,
+      "menurut_titik_tengah": {
+        "jiwa": 15378,
+        "persen": 2.1
+      },
+      "menurut_sel": {
+        "jiwa": 20938,
+        "persen": 2.86
+      },
+      "jauh_tetapi_dihitung_dekat": {
+        "jiwa": 8528,
+        "persen": 1.16
+      },
+      "dekat_tetapi_dihitung_jauh": {
+        "jiwa": 2968,
+        "persen": 0.4
+      }
+    }
+  },
+  "rerata_jarak_penduduk_m": {
+    "lurus_titik_tengah": 1444.4,
+    "lurus_sel": 1415.5,
+    "jalan_titik_tengah": 2116.4,
+    "jalan_sel": 2036.4
+  }
+}

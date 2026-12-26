@@ -1,0 +1,8 @@
+{
+  "name": "skrip-analisis",
+  "private": true,
+  "description": "Skrip perhitungan jarak dan kesalahan titik tengah kelurahan",
+  "dependencies": {
+    "geotiff": "^2.1.3"
+  }
+}

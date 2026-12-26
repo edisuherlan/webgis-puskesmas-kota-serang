@@ -1,0 +1,35 @@
+{
+  "timestamp_osm": "2026-12-26T06:16:18Z",
+  "ways": 26010,
+  "nodes": 169324,
+  "components": 38,
+  "largest_component_nodes": 168402,
+  "largest_component_share": 0.9946,
+  "titik_di_luar_komponen_utama": [],
+  "kelurahan_tidak_terjangkau": 0,
+  "kelurahan_terhitung": 67,
+  "puskesmas_terdekat_sama_dengan_geodesik": 59,
+  "jarak_jalan_min_m": 206.8,
+  "jarak_jalan_max_m": 8028.6,
+  "jarak_jalan_median_m": 2261.3,
+  "jarak_jalan_rerata_m": 2527.3,
+  "jumlah_beda_puskesmas_terdekat": 8,
+  "sambung_kelurahan_maks_m": 670.8,
+  "sambung_puskesmas_maks_m": 31.2,
+  "kelurahan_terdekat_jalan": [
+    {
+      "kode_pum": "36.73.06.1001",
+      "kelurahan": "Taktakan",
+      "puskesmas": "Taktakan",
+      "jarak_m": 206.8
+    }
+  ],
+  "kelurahan_terjauh_jalan": [
+    {
+      "kode_pum": "36.73.06.1013",
+      "kelurahan": "Cibendung",
+      "puskesmas": "Taktakan",
+      "jarak_m": 8028.6
+    }
+  ]
+}

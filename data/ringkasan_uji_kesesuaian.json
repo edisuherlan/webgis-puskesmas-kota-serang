@@ -1,0 +1,33 @@
+{
+  "waktu_uji": "2026-12-26T06:22:33.508Z",
+  "jumlah_kelurahan_acuan": 67,
+  "jumlah_kelurahan_aplikasi": 67,
+  "puskesmas_terdekat_sama": 67,
+  "selisih_maks_m": 0.094,
+  "selisih_median_m": 0.028,
+  "ketelitian_acuan_m": 0.1,
+  "batas_selisih_m": 1,
+  "lulus": true,
+  "waktu_jawab": {
+    "/api/kelurahan": {
+      "permintaan": 100,
+      "median_ms": 247.4,
+      "persentil_95_ms": 273.1,
+      "maks_ms": 281.5,
+      "ukuran_jawaban_maks_bita": 977510
+    },
+    "/api/terdekat": {
+      "permintaan": 100,
+      "median_ms": 37.7,
+      "persentil_95_ms": 47.7,
+      "maks_ms": 61.8,
+      "ukuran_jawaban_maks_bita": 672
+    }
+  },
+  "lingkungan": {
+    "prosesor": "Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz",
+    "memori_gb": 15.8,
+    "sistem_operasi": "Windows_NT 10.0.26300",
+    "klien": "Node v22.15.0, komputer yang sama dengan server"
+  }
+}

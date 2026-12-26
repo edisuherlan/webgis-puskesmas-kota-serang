@@ -1,0 +1,93 @@
+{
+  "puskesmas_luar_diperiksa": 27,
+  "puskesmas_luar_dihitung": 17,
+  "jaringan": {
+    "ruas": 34896,
+    "simpul": 255500,
+    "bagian_komponen_utama": 0.9931
+  },
+  "sambungan_puskesmas_luar_terjauh_m": 55.5,
+  "pengaruh_jaringan_luas": {
+    "titik_jarak_berkurang_lebih_1_m": 14,
+    "pengurangan_terbesar_m": 1099.2,
+    "titik_jarak_bertambah_lebih_1_m": 18
+  },
+  "garis_lurus": {
+    "titik": {
+      "terdekat_di_luar_kota_persen": 12.04,
+      "jumlah_di_luar": 3206,
+      "jarak_lebih_pendek_median_m": 1090.7,
+      "salah_titik_tengah_kota_saja_persen": 17.41,
+      "salah_titik_tengah_dengan_luar_persen": 23.4,
+      "jarak_tambahan_dengan_luar_median_m": 559.7
+    },
+    "penduduk": {
+      "terdekat_di_luar_kota_persen": 7.12,
+      "jumlah_di_luar": 52211,
+      "jarak_lebih_pendek_median_m": 913.1,
+      "salah_titik_tengah_kota_saja_persen": 23.62,
+      "salah_titik_tengah_dengan_luar_persen": 25.83,
+      "jarak_tambahan_dengan_luar_median_m": 446.7
+    },
+    "kelurahan_memuat_titik_di_luar": 20,
+    "titik_menurut_puskesmas": {
+      "Gunungsari": 1044,
+      "Baros": 789,
+      "Ciruas": 447,
+      "Kramatwatu": 400,
+      "Pematang": 205,
+      "Petir": 178,
+      "Cikeusal": 94,
+      "Pabuaran": 49
+    },
+    "titik_tengah_berubah": [
+      "Pancalaksana: Curug -> Baros",
+      "Kemanisan: Curug -> Baros",
+      "Cibendung: Pancur -> Gunungsari",
+      "Pangampelan: Walantaka -> Ciruas",
+      "Kiara: Kalodran -> Ciruas",
+      "Taman Baru: Unyur -> Kramatwatu"
+    ]
+  },
+  "lewat_jalan": {
+    "titik": {
+      "terdekat_di_luar_kota_persen": 13.38,
+      "jumlah_di_luar": 3565,
+      "jarak_lebih_pendek_median_m": 1612.8,
+      "salah_titik_tengah_kota_saja_persen": 20.97,
+      "salah_titik_tengah_dengan_luar_persen": 25.11,
+      "jarak_tambahan_dengan_luar_median_m": 891.9
+    },
+    "penduduk": {
+      "terdekat_di_luar_kota_persen": 7.03,
+      "jumlah_di_luar": 51560,
+      "jarak_lebih_pendek_median_m": 1400.1,
+      "salah_titik_tengah_kota_saja_persen": 22.31,
+      "salah_titik_tengah_dengan_luar_persen": 23.38,
+      "jarak_tambahan_dengan_luar_median_m": 556
+    },
+    "kelurahan_memuat_titik_di_luar": 23,
+    "titik_menurut_puskesmas": {
+      "Gunungsari": 1010,
+      "Baros": 929,
+      "Kramatwatu": 458,
+      "Ciruas": 449,
+      "Pematang": 359,
+      "Pabuaran": 202,
+      "Petir": 158
+    },
+    "titik_tengah_berubah": [
+      "Pancalaksana: Curug -> Baros",
+      "Kemanisan: Curug -> Baros",
+      "Pabuaran: Walantaka -> Pematang",
+      "Cibendung: Taktakan -> Gunungsari",
+      "Kiara: Walantaka -> Ciruas",
+      "Taman Baru: Singandaru -> Kramatwatu"
+    ]
+  },
+  "syarat_aman_dengan_luar": [
+    "Sukalaksana",
+    "Pasuluhan",
+    "Walantaka"
+  ]
+}

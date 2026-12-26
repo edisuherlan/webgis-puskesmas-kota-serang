@@ -1,0 +1,49 @@
+{
+  "jumlah_kelurahan": 67,
+  "jumlah_puskesmas": 16,
+  "jarak_min_m": 114.1,
+  "jarak_max_m": 4966.9,
+  "jarak_median_m": 1650.4,
+  "jarak_rerata_m": 1789,
+  "kelurahan_terdekat": [
+    {
+      "kode_pum": "36.73.06.1001",
+      "kelurahan": "Taktakan",
+      "kecamatan": "Taktakan",
+      "kode_pkm": "1000072223",
+      "puskesmas": "Taktakan",
+      "jarak_m": 114.1
+    }
+  ],
+  "kelurahan_terjauh": [
+    {
+      "kode_pum": "36.73.06.1013",
+      "kelurahan": "Cibendung",
+      "kecamatan": "Taktakan",
+      "kode_pkm": "1000072170",
+      "puskesmas": "Pancur",
+      "jarak_m": 4966.9
+    }
+  ],
+  "jumlah_kelurahan_per_puskesmas_terdekat": {
+    "Curug": 9,
+    "Walantaka": 10,
+    "Cipocok Jaya": 3,
+    "Pancur": 5,
+    "Kalodran": 5,
+    "Taktakan": 5,
+    "Singandaru": 4,
+    "Unyur": 5,
+    "Kilasah": 5,
+    "Kasemen": 3,
+    "Sawah Luhur": 1,
+    "Ciracas": 2,
+    "Banten Girang": 3,
+    "Banjar Agung": 1,
+    "Serang Kota": 2,
+    "Rau": 4
+  },
+  "kelurahan_dengan_seri": [],
+  "selisih_maks_vincenty_haversine_m": 104.5,
+  "jumlah_beda_puskesmas_terdekat_vincenty_haversine": 0
+}

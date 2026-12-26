@@ -1,0 +1,16 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "laravel-vite-plugin": "^1.2.0",
+        "vite": "^6.0.11"
+    },
+    "dependencies": {
+        "@fontsource/public-sans": "^6.0.0",
+        "leaflet": "^1.9.4"
+    }
+}

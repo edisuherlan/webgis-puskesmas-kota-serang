@@ -1,0 +1,39 @@
+# Naskah, basis data lokal, dan perangkat uji pengguna tidak diunggah.
+/naskah/
+/uji_pengguna/
+/CATATAN_KERJA.md
+/basisdata/*
+!/basisdata/siapkan.sql
+
+# Hanya aset yang dipakai kode atau README.
+/aset/*
+!/aset/osm_jalan_kota_serang_v2.json
+!/aset/osm_jalan_sekitar_kota.json
+!/aset/aplikasi_kota.png
+!/aset/aplikasi_ponsel.png
+
+# Hanya skrip yang menghasilkan angka penelitian.
+/catatan/*
+!/catatan/package.json
+!/catatan/package-lock.json
+!/catatan/overpass_jalan_v2.txt
+!/catatan/overpass_jalan_luas.txt
+!/catatan/pustaka_jarak.mjs
+!/catatan/hitung_titik_wakil_kelurahan.js
+!/catatan/hitung_jarak_geodesik.js
+!/catatan/hitung_jarak_jalan.js
+!/catatan/analisis_titik_tengah.mjs
+!/catatan/analisis_batas_kota.mjs
+!/catatan/analisis_ambang_jarak.mjs
+!/catatan/uji_geser_koordinat.mjs
+!/catatan/uji_kesesuaian.js
+!/catatan/uji_warna_titik.mjs
+!/catatan/cek_warna_vs_titik.js
+!/catatan/susun_warna_puskesmas.js
+!/catatan/ambil_penduduk_worldpop.mjs
+!/catatan/pilih_kecamatan_tetangga.mjs
+!/catatan/saring_puskesmas_tetangga.mjs
+
+/data/jarak_jalan_v1_sebelum_koreksi.csv
+/aplikasi/DESIGN.md
+node_modules/

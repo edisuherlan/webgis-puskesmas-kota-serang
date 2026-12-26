@@ -1,0 +1,230 @@
+{
+  "titik_kisi_100_m": 26635,
+  "luas_kota_km2": 266.46,
+  "pengulangan_67_titik_selisih_maks_m": 0.05,
+  "kepekaan_kisi": [
+    {
+      "kisi_m": 50,
+      "titik": 106561,
+      "beda_persen": 17.44
+    },
+    {
+      "kisi_m": 100,
+      "titik": 26635,
+      "beda_persen": 17.41
+    },
+    {
+      "kisi_m": 200,
+      "titik": 6662,
+      "beda_persen": 17.59
+    },
+    {
+      "kisi_m": 400,
+      "titik": 1673,
+      "beda_persen": 17.21
+    }
+  ],
+  "luas_beda_tepat_persen": 17.45,
+  "luas_beda_tepat_km2": 46.49,
+  "kelurahan_luas_beda_lebih_dari_nol": 49,
+  "kelurahan_luas_beda_minimal": {
+    "10%": 32,
+    "25%": 24,
+    "50%": 6
+  },
+  "garis_lurus": {
+    "beda_puskesmas_persen": 17.41,
+    "kelurahan_ada_beda": 47,
+    "jarak_tambahan_pada_titik_beda_m": {
+      "rerata": 607.8,
+      "median": 485.8,
+      "p90": 1337.8,
+      "p95": 1589.6,
+      "maks": 2886.1
+    },
+    "selisih_jarak_mutlak_m": {
+      "rerata": 560.3,
+      "median": 456.3,
+      "p90": 1179.2,
+      "p95": 1444.8,
+      "maks": 2918.1
+    },
+    "selisih_jarak_bertanda_rerata_m": -114.5,
+    "beda_kelas_jarak_persen": 43.8,
+    "jarak_titik_m": {
+      "rerata": 2067.4,
+      "median": 1864.5,
+      "p90": 3659.3,
+      "p95": 4351.9,
+      "maks": 7015.6
+    }
+  },
+  "lewat_jalan": {
+    "beda_puskesmas_persen": 20.97,
+    "kelurahan_ada_beda": 53,
+    "jarak_tambahan_pada_titik_beda_m": {
+      "rerata": 1134.6,
+      "median": 695.8,
+      "p90": 2439.4,
+      "p95": 3210.7,
+      "maks": 7520.6
+    },
+    "selisih_jarak_mutlak_m": {
+      "rerata": 946.1,
+      "median": 713.2,
+      "p90": 2044.5,
+      "p95": 2628.6,
+      "maks": 6211.5
+    },
+    "selisih_jarak_bertanda_rerata_m": -322.9,
+    "beda_kelas_jarak_persen": 54.69,
+    "jarak_titik_m": {
+      "rerata": 3088.5,
+      "median": 2743.5,
+      "p90": 5523.4,
+      "p95": 6624.4,
+      "maks": 11696.2
+    }
+  },
+  "penduduk": {
+    "sel": 23355,
+    "total_worldpop": 733273,
+    "total_resmi": 777730,
+    "kecamatan": {
+      "Cipocok Jaya": {
+        "worldpop": 106062,
+        "resmi": 112673,
+        "rasio": 0.94
+      },
+      "Curug": {
+        "worldpop": 60788,
+        "resmi": 67631,
+        "rasio": 0.9
+      },
+      "Kasemen": {
+        "worldpop": 73346,
+        "resmi": 122188,
+        "rasio": 0.6
+      },
+      "Serang": {
+        "worldpop": 286014,
+        "resmi": 241381,
+        "rasio": 1.18
+      },
+      "Taktakan": {
+        "worldpop": 111957,
+        "resmi": 116847,
+        "rasio": 0.96
+      },
+      "Walantaka": {
+        "worldpop": 95105,
+        "resmi": 117010,
+        "rasio": 0.81
+      }
+    },
+    "garis_lurus": {
+      "worldpop": {
+        "jiwa_beda": 173228,
+        "beda_persen": 23.62,
+        "jarak_tambahan_median_m": 426.6,
+        "jarak_tambahan_p95_m": 1516.9,
+        "beda_kelas_jarak_persen": 36.96
+      },
+      "disesuaikan": {
+        "jiwa_beda": 170891,
+        "beda_persen": 21.97,
+        "jarak_tambahan_median_m": 430.1,
+        "jarak_tambahan_p95_m": 1525.1,
+        "beda_kelas_jarak_persen": 38.16
+      }
+    },
+    "lewat_jalan": {
+      "worldpop": {
+        "jiwa_beda": 163567,
+        "beda_persen": 22.31,
+        "jarak_tambahan_median_m": 543.5,
+        "jarak_tambahan_p95_m": 2439.4,
+        "beda_kelas_jarak_persen": 51.66
+      },
+      "disesuaikan": {
+        "jiwa_beda": 161254,
+        "beda_persen": 20.73,
+        "jarak_tambahan_median_m": 545.7,
+        "jarak_tambahan_p95_m": 2439.4,
+        "beda_kelas_jarak_persen": 52.5
+      }
+    }
+  },
+  "titik_tengah_berbobot_penduduk": {
+    "di_luar_poligon": 0,
+    "pergeseran_m": {
+      "rerata": 287.4,
+      "median": 218.8,
+      "p90": 579.4,
+      "p95": 835.1,
+      "maks": 966.6
+    },
+    "kelurahan_jawaban_berubah": {
+      "lurus": 1,
+      "jalan": 4
+    },
+    "penduduk_beda_persen": {
+      "lurus": 22.89,
+      "jalan": 21.34
+    },
+    "titik_kisi_beda_persen": {
+      "lurus": 17.35,
+      "jalan": 20.18
+    }
+  },
+  "lurus_banding_jalan_per_titik": {
+    "beda_puskesmas_persen": 17.3,
+    "jarak_jalan_tambahan_jika_ikut_garis_lurus_m": {
+      "rerata": 827.1,
+      "median": 385.8,
+      "p90": 2189.6,
+      "p95": 2310.8,
+      "maks": 7520.6
+    },
+    "median_rasio_jalan_lurus": 1.43
+  },
+  "sambungan_titik_ke_jalan_m": {
+    "rerata": 146.9,
+    "median": 69.6,
+    "p90": 388.8,
+    "p95": 586.9,
+    "maks": 1838.9
+  },
+  "titik_dekat_jalan": [
+    {
+      "sambungan_maks_m": 100,
+      "titik": 15979,
+      "bagian_titik_persen": 59.99,
+      "beda_lurus_persen": 20.01,
+      "beda_jalan_persen": 20.64
+    },
+    {
+      "sambungan_maks_m": 200,
+      "titik": 20686,
+      "bagian_titik_persen": 77.66,
+      "beda_lurus_persen": 18.76,
+      "beda_jalan_persen": 20.14
+    }
+  ],
+  "syarat_aman": {
+    "kelurahan_memenuhi": 6,
+    "kelurahan_tidak_memenuhi": 61,
+    "tidak_memenuhi_dan_ada_beda": 49
+  },
+  "korelasi_spearman_dengan_luas_beda": {
+    "rasio_margin_jari": -0.828,
+    "margin": -0.842,
+    "luas": -0.058,
+    "jarak_titik_tengah": 0.092
+  },
+  "waktu_pembagian_wilayah_ms": {
+    "pengulangan": 50,
+    "median": 371.1,
+    "p95": 411
+  }
+}
